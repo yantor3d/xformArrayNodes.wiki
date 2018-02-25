@@ -1,7 +1,7 @@
 # vectorToPointArray
-PLACEHOLDER NODE DESCRIPTION
+Converts an array of vectors to an array of points.
 
 Attribute Name | Description | Attribute Type 
 -------------- | -------------- | --------------
-**inputVector (iv)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | vectorArray
-**outputPoint (op)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | pointArray
+**inputVector (iv)** | An array of vectors. | vectorArray
+**outputPoint (op)** | An array of points. | pointArray
