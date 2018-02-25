@@ -15,4 +15,4 @@ Attribute Name | Description | Attribute Type
 **fillValueY (fvy)** | The Y component of `fillValue`. | doubleAngle
 **fillValueZ (fvz)** | The Z component of `fillValue`. | doubleAngle
 **size (s)** | Size of the `output` array. |int
-**output (o)** | A double array of the `input` values in the current angular UI unit. | doubleArray
+**output (o)** | An Euler Angle array. | doubleArray
