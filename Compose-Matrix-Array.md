@@ -10,4 +10,4 @@ Attribute Name | Description | Attribute Type
 **inputShear (ish)** | Shear components of a transform. | vectorArray
 **inputRotateOrder (iro)** | Rotate order of the transforms. | enum
 **useEulerRotation (uer)** | If True, `inputRotate` will be used to orient the matrices. Otherwise, `inputQuat` will be used. | bool
-**outputMatrix (om)** | An matrix array. | matrixArray
+**outputMatrix (om)** | A matrix array. | matrixArray
