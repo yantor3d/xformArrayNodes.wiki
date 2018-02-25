@@ -8,8 +8,8 @@ Attribute Name | Description | Attribute Type
 **inputRotateY (iry)** | The Y component of `inputRotate`. | doubleAngle
 **inputRotateZ (irz)** | The Z component of `inputRotate`. | doubleAngle
 **inputAngleX (iax)** | Angle values that will be used as the X component in the `outputRotate` array if `inputMethod` is set to `From Angles`. | angleArray
-**inputAngleY (iay)** | Angle values that will be used as the X component in the `outputRotate` array if `inputMethod` is set to `From Angles`. | angleArray 
-**inputAngleY (iaz)** | Angle values that will be used as the X component in the `outputRotate` array if `inputMethod` is set to `From Angles`. | angleArray
+**inputAngleY (iay)** | Angle values that will be used as the Y component in the `outputRotate` array if `inputMethod` is set to `From Angles`. | angleArray 
+**inputAngleY (iaz)** | Angle values that will be used as the Z component in the `outputRotate` array if `inputMethod` is set to `From Angles`. | angleArray
 **fillValue (fv)** | Value that will be placed in the output array if there is no input for that index. | doubleAngle3
 **fillValueX (fvx)** | The X component of `fillValue`. | doubleAngle
 **fillValueY (fvy)** | The Y component of `fillValue`. | doubleAngle
