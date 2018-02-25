@@ -1,9 +1,9 @@
 # vectorArrayMatrixOp
-PLACEHOLDER NODE DESCRIPTION
+Returns the result of vector/matrix operations.
 
 Attribute Name | Description | Attribute Type 
 -------------- | -------------- | --------------
-**inputVector (iv)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | vectorArray
-**inputMatrix (im)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | matrixArray
-**operation (op)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | enum
-**outputVector (ov)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | vectorArray
+**inputVector (iv)** | An array of vectors. If `operation` is set to 'Point Matrix Product', the values are treated as points. | vectorArray
+**inputMatrix (im)** | An array of matrices. | matrixArray
+**operation (op)** | Selects the operation: Vector Matrix Product, Point Matrix Product. | enum
+**outputVector (ov)** | Results of `operation`. | vectorArray
