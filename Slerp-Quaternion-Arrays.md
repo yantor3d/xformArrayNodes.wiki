@@ -7,4 +7,4 @@ Attribute Name | Description | Attribute Type
 **inputQuat2 (iq2)** | Quaternions to rotate to. | quatArray
 **tween (t)** | Interpolation value. As `t` goes from 0 to 1, the quaternions returned go from `inputQuat1` to `inputQuat2`. | double
 **spin (s)** | Number of complete revolutions around the axis. If negative, the interpolation takes the "long way". | int
-**outputQuat (oq)** | Blended quaternion rotations. | quatArray
+**outputQuat (oq)** | Quaternions that have been interpolated from `inputVector1` to `inputVector2`. | quatArray
