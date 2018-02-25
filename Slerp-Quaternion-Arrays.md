@@ -1,10 +1,10 @@
 # slerpQuatArrays
-PLACEHOLDER NODE DESCRIPTION
+Returns the spherical interpolation from `inputQuat1` to `inputQuat2.
 
 Attribute Name | Description | Attribute Type 
 -------------- | -------------- | --------------
-**inputQuat1 (iq1)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | quatArray
-**inputQuat1 (iq1)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | quatArray
-**tween (t)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | double
-**spin (s)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | int
-**outputQuat (oq)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | quatArray
+**inputQuat1 (iq1)** | Quaternions to rotate from. | quatArray
+**inputQuat2 (iq2)** | Quaternions to rotate to. | quatArray
+**tween (t)** | Interpolation value. As `t` goes from 0 to 1, the quaternions returned go from `inputQuat1` to `inputQuat2`. | double
+**spin (s)** | Number of complete revolutions around the axis. If negative, the interpolation takes the "long way". | int
+**outputQuat (oq)** | Blended quaternion rotations. | quatArray
