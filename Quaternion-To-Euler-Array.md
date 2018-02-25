@@ -1,8 +1,8 @@
 # quatToEulerArray
-PLACEHOLDER NODE DESCRIPTION
+Converts an array of quaternion rotations to an array of Euler rotations.
 
 Attribute Name | Description | Attribute Type 
 -------------- | -------------- | --------------
-**inputQuat (iq)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | quatArray
-**inputRotateOrder (iro)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | enum
-**outputRotate (or)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | eulerArray
+**inputQuat (iq)** | Input quaternion rotations. | quatArray
+**inputRotateOrder (iro)** | Rotation order of `outputRotate`. | enum
+**outputRotate (or)** | Output Euler rotations. | eulerArray
