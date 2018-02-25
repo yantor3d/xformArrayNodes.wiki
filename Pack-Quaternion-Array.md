@@ -12,10 +12,10 @@ Attribute Name | Description | Attribute Type
 **inputY (iy)** | Values that will be used as the Y component in the `outputQuat` array if `inputMethod` is set to 'Components' | doubleArray
 **inputZ (iz)** | Values that will be used as the Z component in the `outputQuat` array if `inputMethod` is set to 'Components' | doubleArray
 **inputW (iw)** | Values that will be used as the W component in the `outputQuat` array if `inputMethod` is set to 'Components' | doubleArray
-**inputVector1 (iv1)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | vectorArray
-**inputVector2 (iv2)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | vectorArray
-**inputAxis (iax)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | vectorArray
-**inputAngle (ia)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | angleArray
+**inputVector1 (iv1)** | Vector to be rotated from by `outputQuat` array if `inputMethod` is set to 'Vectors' | vectorArray
+**inputVector2 (iv2)** | Vector to be rotated to by `outputQuat` array if `inputMethod` is set to 'Vectors' | vectorArray
+**inputAxis (iax)** | Vector representing the pivot axis of `outputQuat` if `inputMethod` is set to 'Axis Angle' | vectorArray
+**inputAngle (ia)** | Rotation around `inputAxis` of `outputQuat` if `inputMethod` is set to 'Axis Angle' | angleArray
 **fillValue (fv)** | Value that will be placed in the `outputQuat` array if there is no input for that index. | double4
 **fillValueX (fvx)** | The X component of `fillValue`. | double
 **fillValueY (fvy)** | The Y component of `fillValue`. | double
