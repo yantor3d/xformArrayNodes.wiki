@@ -1,5 +1,5 @@
 # decomposeMatrixArray
-Constructs arrays of transform components from an array of matrices.
+Constructs arrays of transform components by decomposing an array of matrices.
 
 Attribute Name | Description | Attribute Type 
 -------------- | -------------- | --------------
