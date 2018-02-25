@@ -23,4 +23,4 @@ Attribute Name | Description | Attribute Type
 **fillValueW (fvw)** | The W component of `fillValue`. | double
 **size (s)** | Size of the `outputQuat` array. | int
 **inputMethod (im)** | Selects the method by which the `outputQuat` is filled. | enum
-**outputQuat (oq)** | PLACEHOLDER ATTRIBUTE DESCRIPTION | quatArray
+**outputQuat (oq)** | An array of quaternions. | quatArray
