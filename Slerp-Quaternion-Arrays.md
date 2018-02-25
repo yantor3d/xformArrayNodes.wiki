@@ -1,5 +1,5 @@
 # slerpQuatArrays
-Returns the spherical interpolation from `inputQuat1` to `inputQuat2.
+Returns the spherical interpolation from `inputQuat1` to `inputQuat2`.
 
 Attribute Name | Description | Attribute Type 
 -------------- | -------------- | --------------
