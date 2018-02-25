@@ -1,4 +1,4 @@
-# vectorArrayBinaryOp
+# vectorArrayScalarOp
 PLACEHOLDER NODE DESCRIPTION
 
 Attribute Name | Description | Attribute Type 
